@@ -1,0 +1,1106 @@
+{
+  "id": "10691658-3983-4e5c-aea6-bd4b6df81a70",
+  "revision": 0,
+  "last_node_id": 252,
+  "last_link_id": 634,
+  "nodes": [
+    {
+      "id": 252,
+      "type": "c10ca8e6-1202-4821-b808-a0ad6e70b624",
+      "pos": [
+        610,
+        30
+      ],
+      "size": [
+        270,
+        376
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "previewExposures": []
+      },
+      "inputs": [
+        {
+          "label": "guidance引导强度",
+          "name": "guidance",
+          "type": "FLOAT",
+          "widget": {
+            "name": "guidance"
+          },
+          "link": null
+        },
+        {
+          "label": "种子",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "label": "步数",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        },
+        {
+          "label": "引导器",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "label": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "label": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "label": "批次",
+          "name": "batch_size",
+          "type": "INT",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "Flux1-dev人物正面照生成",
+      "widgets_values": [
+        "default",
+        2.5,
+        0,
+        40,
+        "dpmpp_2m",
+        "sgm_uniform",
+        1024,
+        1024,
+        8,
+        ""
+      ],
+      "widgets_values_named": {
+        "device": "default",
+        "guidance": 2.5,
+        "seed": 0,
+        "steps": 40,
+        "sampler_name": "dpmpp_2m",
+        "scheduler": "sgm_uniform",
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 8,
+        "text": ""
+      },
+      "shape": 2
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "c10ca8e6-1202-4821-b808-a0ad6e70b624",
+        "version": 1,
+        "state": {
+          "lastGroupId": 15,
+          "lastNodeId": 252,
+          "lastLinkId": 634,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Flux1-dev人物正面照生成",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -140,
+            120,
+            128,
+            100
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            1270,
+            270,
+            128,
+            68
+          ]
+        },
+        "inputs": [
+          {
+            "id": "eee47870-47b4-4c6f-8d04-6ac94f85b3ae",
+            "name": "device",
+            "type": "COMBO",
+            "linkIds": [
+              626
+            ],
+            "pos": [
+              -11.997421727871597,
+              154.00043625740466
+            ]
+          },
+          {
+            "id": "91d8de24-bada-4922-8124-2ab6773c6476",
+            "name": "guidance",
+            "type": "FLOAT",
+            "linkIds": [
+              627
+            ],
+            "pos": [
+              -11.997421727871597,
+              182.01239025827778
+            ]
+          },
+          {
+            "id": "d8ded354-94db-4e5c-9941-5db8baec67f4",
+            "name": "seed",
+            "type": "INT",
+            "linkIds": [
+              628
+            ],
+            "pos": [
+              -11.997421727871597,
+              210.00640047151114
+            ]
+          },
+          {
+            "id": "06511921-082d-4bfe-8d8e-55cf90407703",
+            "name": "steps",
+            "type": "INT",
+            "linkIds": [
+              629
+            ],
+            "pos": [
+              -11.997421727871597,
+              238.0183709119515
+            ]
+          },
+          {
+            "id": "fbbc8aaf-3790-4252-9f8d-f78fbbeaf027",
+            "name": "sampler_name",
+            "type": "COMBO",
+            "linkIds": [
+              630
+            ],
+            "pos": [
+              -11.997421727871597,
+              266.0123893449685
+            ]
+          },
+          {
+            "id": "05eafc00-463e-49a0-b6e2-8b3790bd9d22",
+            "name": "scheduler",
+            "type": "COMBO",
+            "linkIds": [
+              631
+            ],
+            "pos": [
+              -11.997421727871597,
+              294.0064159977691
+            ]
+          },
+          {
+            "id": "2f2da3a5-29d1-4723-b5ec-a0f503d6091a",
+            "name": "width",
+            "type": "INT",
+            "linkIds": [
+              632
+            ],
+            "pos": [
+              -11.997421727871597,
+              322.01838643820946
+            ]
+          },
+          {
+            "id": "9bc5a3c6-3eed-481e-8f52-a8c96f19c1c5",
+            "name": "height",
+            "type": "INT",
+            "linkIds": [
+              633
+            ],
+            "pos": [
+              -11.997421727871597,
+              350.01240487122647
+            ]
+          },
+          {
+            "id": "c9ea6da9-2562-4a10-a2a6-b891c9895874",
+            "name": "batch_size",
+            "type": "INT",
+            "linkIds": [
+              634
+            ],
+            "pos": [
+              -11.997421727871597,
+              378.0064150844598
+            ]
+          },
+          {
+            "id": "c78c186d-0c1e-4b9c-b695-b27a6ebbb47a",
+            "name": "text",
+            "type": "STRING",
+            "linkIds": [
+              625
+            ],
+            "pos": [
+              -11.997421727871597,
+              425.01624533679495
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "d1180f99-25df-4bff-a121-5c6574d361d4",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "linkIds": [
+              568
+            ],
+            "localized_name": "图像",
+            "pos": [
+              1270.008877442468,
+              299.9963931280046
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 233,
+            "type": "UNETLoader",
+            "pos": [
+              140,
+              100
+            ],
+            "size": [
+              270,
+              110
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "UNETLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "cnr_id": "comfy-core",
+              "ver": "0.3.40",
+              "models": [
+                {
+                  "name": "flux1-dev.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/flux1-dev/resolve/main/flux1-dev.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  561
+                ]
+              }
+            ],
+            "widgets_values": [
+              "flux1-dev.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "flux1-dev.safetensors",
+              "weight_dtype": "default"
+            }
+          },
+          {
+            "id": 236,
+            "type": "CLIPTextEncode",
+            "pos": [
+              450,
+              100
+            ],
+            "size": [
+              330,
+              120
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "CLIPTextEncode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "cnr_id": "comfy-core",
+              "ver": "0.18.1"
+            },
+            "inputs": [
+              {
+                "localized_name": "文本",
+                "name": "text",
+                "type": "STRING",
+                "widget": {
+                  "name": "text"
+                },
+                "link": 625
+              },
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 541
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "条件",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  539,
+                  567
+                ]
+              }
+            ],
+            "widgets_values": [
+              ""
+            ],
+            "widgets_values_named": {
+              "text": ""
+            }
+          },
+          {
+            "id": 239,
+            "type": "ConditioningZeroOut",
+            "pos": [
+              450,
+              270
+            ],
+            "size": [
+              230,
+              40
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 5,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "ConditioningZeroOut",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "cnr_id": "comfy-core",
+              "ver": "0.3.40"
+            },
+            "inputs": [
+              {
+                "localized_name": "条件",
+                "name": "conditioning",
+                "type": "CONDITIONING",
+                "link": 539
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "条件",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  566
+                ]
+              }
+            ]
+          },
+          {
+            "id": 234,
+            "type": "DualCLIPLoader",
+            "pos": [
+              140,
+              280
+            ],
+            "size": [
+              270,
+              170
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "DualCLIPLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "cnr_id": "comfy-core",
+              "ver": "0.3.40",
+              "models": [
+                {
+                  "name": "clip_l.safetensors",
+                  "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/clip_l.safetensors",
+                  "directory": "text_encoders"
+                },
+                {
+                  "name": "t5xxl_fp16.safetensors",
+                  "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/t5xxl_fp16.safetensors",
+                  "directory": "text_encoders"
+                }
+              ]
+            },
+            "inputs": [
+              {
+                "label": "CLIP名称1",
+                "localized_name": "CLIP名称1",
+                "name": "clip_name1",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name1"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "设备",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                },
+                "link": 626
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  541
+                ]
+              }
+            ],
+            "widgets_values": [
+              "clip_l.safetensors",
+              "t5xxl_fp16.safetensors",
+              "flux",
+              "default"
+            ],
+            "widgets_values_named": {
+              "clip_name1": "clip_l.safetensors",
+              "clip_name2": "t5xxl_fp16.safetensors",
+              "type": "flux",
+              "device": "default"
+            }
+          },
+          {
+            "id": 247,
+            "type": "FluxGuidance",
+            "pos": [
+              820,
+              100
+            ],
+            "size": [
+              210,
+              60
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "FluxGuidance"
+            },
+            "inputs": [
+              {
+                "localized_name": "条件",
+                "name": "conditioning",
+                "type": "CONDITIONING",
+                "link": 567
+              },
+              {
+                "localized_name": "引导",
+                "name": "guidance",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "guidance"
+                },
+                "link": 627
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "条件",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  564
+                ]
+              }
+            ],
+            "widgets_values": [
+              2.5
+            ],
+            "widgets_values_named": {
+              "guidance": 2.5
+            }
+          },
+          {
+            "id": 248,
+            "type": "KSampler",
+            "pos": [
+              820,
+              220
+            ],
+            "size": [
+              210,
+              270
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "KSampler"
+            },
+            "inputs": [
+              {
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 561
+              },
+              {
+                "localized_name": "种子",
+                "name": "seed",
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": 628
+              },
+              {
+                "localized_name": "步数",
+                "name": "steps",
+                "type": "INT",
+                "widget": {
+                  "name": "steps"
+                },
+                "link": 629
+              },
+              {
+                "localized_name": "采样器名称",
+                "name": "sampler_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "sampler_name"
+                },
+                "link": 630
+              },
+              {
+                "localized_name": "调度器",
+                "name": "scheduler",
+                "type": "COMBO",
+                "widget": {
+                  "name": "scheduler"
+                },
+                "link": 631
+              },
+              {
+                "localized_name": "正面条件",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 564
+              },
+              {
+                "localized_name": "负面条件",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 566
+              },
+              {
+                "localized_name": "Latent图像",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 565
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Latent",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  560
+                ]
+              }
+            ],
+            "widgets_values": [
+              0,
+              "randomize",
+              40,
+              1,
+              "dpmpp_2m",
+              "sgm_uniform",
+              1
+            ],
+            "widgets_values_named": {
+              "seed": 0,
+              "control_after_generate": "randomize",
+              "steps": 40,
+              "cfg": 1,
+              "sampler_name": "dpmpp_2m",
+              "scheduler": "sgm_uniform",
+              "denoise": 1
+            }
+          },
+          {
+            "id": 232,
+            "type": "VAELoader",
+            "pos": [
+              140,
+              510
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "VAELoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "cnr_id": "comfy-core",
+              "ver": "0.3.40",
+              "models": [
+                {
+                  "name": "ae.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Lumina_Image_2.0_Repackaged/resolve/main/split_files/vae/ae.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  563
+                ]
+              }
+            ],
+            "widgets_values": [
+              "ae.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "ae.safetensors"
+            }
+          },
+          {
+            "id": 249,
+            "type": "EmptyLatentImage",
+            "pos": [
+              820,
+              550
+            ],
+            "size": [
+              210,
+              110
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "EmptyLatentImage"
+            },
+            "inputs": [
+              {
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 632
+              },
+              {
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 633
+              },
+              {
+                "localized_name": "批量大小",
+                "name": "batch_size",
+                "type": "INT",
+                "widget": {
+                  "name": "batch_size"
+                },
+                "link": 634
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Latent",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  565
+                ]
+              }
+            ],
+            "widgets_values": [
+              1024,
+              1024,
+              8
+            ],
+            "widgets_values_named": {
+              "width": 1024,
+              "height": 1024,
+              "batch_size": 8
+            }
+          },
+          {
+            "id": 250,
+            "type": "VAEDecode",
+            "pos": [
+              1060,
+              240
+            ],
+            "size": [
+              140,
+              50
+            ],
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "VAEDecode"
+            },
+            "inputs": [
+              {
+                "localized_name": "Latent",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 560
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 563
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  568
+                ]
+              }
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "id": 13,
+            "title": "提示词",
+            "bounding": [
+              440,
+              30,
+              350,
+              289
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 14,
+            "title": "模型加载",
+            "bounding": [
+              130,
+              30,
+              290,
+              570
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 15,
+            "title": "采样",
+            "bounding": [
+              810,
+              30,
+              230,
+              650
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 541,
+            "origin_id": 234,
+            "origin_slot": 0,
+            "target_id": 236,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 539,
+            "origin_id": 236,
+            "origin_slot": 0,
+            "target_id": 239,
+            "target_slot": 0,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 567,
+            "origin_id": 236,
+            "origin_slot": 0,
+            "target_id": 247,
+            "target_slot": 0,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 561,
+            "origin_id": 233,
+            "origin_slot": 0,
+            "target_id": 248,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 564,
+            "origin_id": 247,
+            "origin_slot": 0,
+            "target_id": 248,
+            "target_slot": 5,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 566,
+            "origin_id": 239,
+            "origin_slot": 0,
+            "target_id": 248,
+            "target_slot": 6,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 565,
+            "origin_id": 249,
+            "origin_slot": 0,
+            "target_id": 248,
+            "target_slot": 7,
+            "type": "LATENT"
+          },
+          {
+            "id": 560,
+            "origin_id": 248,
+            "origin_slot": 0,
+            "target_id": 250,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 563,
+            "origin_id": 232,
+            "origin_slot": 0,
+            "target_id": 250,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 568,
+            "origin_id": 250,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 626,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 234,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 627,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 247,
+            "target_slot": 1,
+            "type": "FLOAT"
+          },
+          {
+            "id": 628,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 248,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 629,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 248,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 630,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 248,
+            "target_slot": 3,
+            "type": "COMBO"
+          },
+          {
+            "id": 631,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 248,
+            "target_slot": 4,
+            "type": "COMBO"
+          },
+          {
+            "id": 632,
+            "origin_id": -10,
+            "origin_slot": 6,
+            "target_id": 249,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 633,
+            "origin_id": -10,
+            "origin_slot": 7,
+            "target_id": 249,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 634,
+            "origin_id": -10,
+            "origin_slot": 8,
+            "target_id": 249,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 625,
+            "origin_id": -10,
+            "origin_slot": 9,
+            "target_id": 236,
+            "target_slot": 0,
+            "type": "STRING"
+          }
+        ],
+        "extra": {}
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        -9.184862116514466,
+        209.85006099717393
+      ]
+    },
+    "linearData": {
+      "inputs": [
+        [
+          "10691658-3983-4e5c-aea6-bd4b6df81a70:72:text",
+          "text"
+        ],
+        [
+          "10691658-3983-4e5c-aea6-bd4b6df81a70:74:seed",
+          "seed"
+        ],
+        [
+          "10691658-3983-4e5c-aea6-bd4b6df81a70:74:guidance",
+          "guidance"
+        ],
+        [
+          "10691658-3983-4e5c-aea6-bd4b6df81a70:74:steps",
+          "steps"
+        ],
+        [
+          "10691658-3983-4e5c-aea6-bd4b6df81a70:74:width",
+          "width"
+        ],
+        [
+          "10691658-3983-4e5c-aea6-bd4b6df81a70:74:height",
+          "height"
+        ],
+        [
+          "10691658-3983-4e5c-aea6-bd4b6df81a70:74:batch_size",
+          "batch_size"
+        ]
+      ],
+      "outputs": [
+        "28"
+      ]
+    },
+    "frontendVersion": "1.62.3"
+  },
+  "version": 0.4
+}
